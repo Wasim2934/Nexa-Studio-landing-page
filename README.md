@@ -10,8 +10,8 @@ A modern and fully responsive landing page built using **HTML5** and **CSS3**. T
 
 ## 📸 Preview
 
-![Project Preview](./ss.png)
-![Project Preview](./ss1.png)
+![Project Preview](./assets/ss.png)
+![Project Preview](./assets/ss1.png)
 
 ---
 
